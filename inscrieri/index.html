@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#04120f">
+  <title>Înscriere — Trail La Cabană 2026</title>
+  <link rel="icon" href="../assets/media/Trail-la-cabana_Logo-principal-portrait-1-100x100.webp">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/registration.css?v=2">
+  <script defer src="../assets/app.js"></script>
+  <script defer src="../assets/registration.js?v=7"></script>
+</head>
+<body>
+<a class="tlcx-skip" href="#content">Sari la conținut</a>
+<header class="tlcx-header">
+  <a class="tlcx-logo" href="../index.html"><img src="../assets/media/Trail-la-cabana_Logo-principal-landscape.png" alt="Trail La Cabană"></a>
+  <button class="tlcx-toggle" type="button" aria-expanded="false" aria-controls="tlcx-menu"><span></span><span></span><span></span><b>Meniu</b></button>
+  <nav id="tlcx-menu" class="tlcx-menu" aria-label="Navigație principală">
+    <a href="https://trail-la-cabana.ro/eveniment/">Eveniment</a><a href="index.html">Înscrieri</a><a href="https://trail-la-cabana.ro/galerie/">Galerie</a><a href="https://trail-la-cabana.ro/comunitate/">Comunitate</a><a href="https://trail-la-cabana.ro/contact/">Contact</a>
+    <div class="tlcx-rank"><button type="button" aria-expanded="false">Clasamente <span aria-hidden="true">▾</span></button><div class="tlcx-rank-dropdown"><a href="https://time-it.go.ro/2025/TraillaCabana/">2025</a><a href="https://time-it.go.ro/2024/TraillaCabana/">2024</a><a href="https://time-it.go.ro/2023/TraillaCabana/">2023</a><a href="https://time-it.go.ro/2022/TraillaCabana/">2022</a><a href="https://time-it.go.ro/2021/TraillaCabana/">2021</a><a href="https://time-it.go.ro/2020/TraillaCabana/">2020</a><a href="https://time-it.go.ro/2019/TraillaCabana/">2019</a><a href="https://time-it.go.ro/gallery/v2/?2025TLC">2018</a></div></div>
+    <a class="tlcx-signup" href="index.html">Înscrie-te</a>
+  </nav>
+</header>
+<main id="content" class="registration-page">
+  <div class="registration-wrap">
+    <header class="registration-intro"><span>Înscrieri deschise</span><h1>Înscrie-te la Trail La Cabană</h1><p>19 septembrie 2026 · Slobozia, Ciurea, Iași</p></header>
+    <div class="registration-grid">
+      <section class="registration-card">
+        <form id="registration-form" class="registration-form">
+          <h2>Datele participantului</h2>
+          <div class="reg-field full"><label for="reg-name">Nume și prenume</label><input id="reg-name" name="name" autocomplete="name" required></div>
+          <div class="reg-field"><label for="reg-email">E-mail</label><input id="reg-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="reg-field"><label for="reg-phone">Telefon</label><input id="reg-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="reg-field"><label for="reg-birth">Data nașterii</label><input id="reg-birth" name="birthDate" type="date" required></div>
+          <div class="reg-field"><label for="reg-gender">Sex</label><select id="reg-gender" name="gender" required><option value="">Alege</option><option value="F">Feminin</option><option value="M">Masculin</option></select></div>
+          <h2>Alege cursa</h2>
+          <div class="reg-radios full"><label class="reg-choice"><input type="radio" name="race" value="21" checked> Semimaraton 21K</label><label class="reg-choice"><input type="radio" name="race" value="11"> Cros 11K</label><label class="reg-choice"><input type="radio" name="race" value="3"> Cros Popular 3K</label></div>
+          <h2>Alege pachetul</h2>
+          <div class="reg-radios reg-payment full"><label class="reg-choice"><input type="radio" name="package" value="no" checked> Fără tricou</label><label class="reg-choice"><input type="radio" name="package" value="shirt"> Cu tricou oficial (+30 lei)</label></div>
+          <div id="shirt-details" class="shirt-details"><div class="reg-field"><label for="shirt-cut">Croială</label><select id="shirt-cut" name="shirtCut"><option value="">Alege</option><option>Feminin</option><option>Masculin</option></select></div><div class="reg-field"><label for="shirt-size">Mărime</label><select id="shirt-size" name="shirtSize"><option value="">Alege</option><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option></select></div></div>
+          <h2>Metoda de plată</h2>
+          <div class="reg-radios reg-payment full"><label class="reg-choice"><input type="radio" name="paymentMethod" value="card" checked> Card online</label><label class="reg-choice"><input type="radio" name="paymentMethod" value="bank"> Transfer bancar</label></div>
+          <div class="reg-terms full"><input id="reg-terms" type="checkbox" required><label for="reg-terms">Am citit și accept <a href="https://trail-la-cabana.ro/regulament/">regulamentul competiției</a>, <a href="https://trail-la-cabana.ro/politica-de-rambursare/">politica de rambursare</a> și <a href="https://trail-la-cabana.ro/politica-de-confidentialitate/">prelucrarea datelor personale</a>.</label></div>
+          <p class="reg-note full">Versiune locală de test: datele sunt păstrate numai în acest browser. Versiunea publică le va salva securizat pe server.</p>
+        </form>
+        <section id="bank-result" class="bank-result" aria-live="polite"><h2>Înscriere înregistrată — transfer bancar</h2><p>Referință obligatorie: <code id="bank-reference"></code></p><p>Sumă: <strong id="bank-amount"></strong></p><p>Beneficiar: Asociația Cultural Umanitară FIII SATELOR<br>IBAN: <strong>RO73BRDE240SV48218172400</strong><br>Banca: BRD Groupe Société Générale</p><p>Confirmarea va fi trimisă la <strong id="bank-email"></strong> după verificarea transferului.</p></section>
+      </section>
+      <aside class="registration-side registration-summary">
+        <h2>Sumar comandă</h2>
+        <div class="summary-line"><span id="summary-race">Semimaraton 21K</span><strong id="summary-package">fără tricou</strong></div>
+        <div class="summary-line"><span>Taxă de participare</span><strong><span id="summary-base">130</span> lei</strong></div>
+        <div id="registration-discount-row" class="summary-line summary-discount" hidden><span>Reducere</span><strong>−<span id="registration-discount">0</span> lei</strong></div>
+        <div class="summary-coupon"><label for="registration-coupon">Ai un cupon sau un voucher?</label><div><input id="registration-coupon" autocomplete="off" placeholder="Ex.: VPXMXBCB"><button id="registration-apply-coupon" type="button">Aplică</button></div><p id="registration-coupon-message" aria-live="polite"></p><small>Codurile de reducere recalculează suma. Codul pentru tricou selectează automat tricoul gratuit.</small></div>
+        <div class="summary-total"><span>Total de plată</span><strong><span id="registration-total">130</span> lei</strong></div>
+        <button class="summary-submit" type="submit" form="registration-form"><span id="summary-action">Continuă la plata cu cardul</span></button>
+        <p class="summary-lock">Continuarea este posibilă după completarea formularului și acceptarea regulamentului.</p>
+        <ul class="summary-perks"><li>Număr de concurs și cronometrare electronică</li><li>Puncte de hidratare pe traseu</li><li>Medalie de finisher și diplomă</li><li>Înscriere automată la tombolă</li></ul>
+      </aside>
+    </div>
+  </div>
+</main>
+<footer class="tlcx-footer"><div><img src="../assets/media/Trail-la-cabana_Logo-principal-landscape.png" alt="Trail La Cabană"><p>Alergare, natură și comunitate în pădurile din Ciurea.</p></div><div><strong>Informații</strong><a href="https://trail-la-cabana.ro/regulament/">Regulament</a><a href="https://trail-la-cabana.ro/politica-de-rambursare/">Rambursare</a><a href="https://trail-la-cabana.ro/politica-de-confidentialitate/">Confidențialitate</a></div><div><strong>Contact</strong><a href="mailto:contact@trail-la-cabana.ro">contact@trail-la-cabana.ro</a><span>19 septembrie 2026</span></div></footer>
+</body>
+</html>

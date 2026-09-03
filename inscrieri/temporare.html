@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Înscrieri temporare — administrare TLC</title>
+  <link rel="stylesheet" href="temporare.css">
+  <script defer src="temporare.js"></script>
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">TRAIL LA CABANĂ · ADMINISTRARE LOCALĂ</p><h1>Înscrieri temporare</h1><p>Date salvate înainte de confirmarea plății.</p></div><button id="refresh" type="button">Reîncarcă tabelul</button></header>
+    <section class="stats"><article><span>Total temporare</span><strong id="count">0</strong></article><article><span>Card — în așteptare</span><strong id="card-count">0</strong></article><article><span>Transfer — în așteptare</span><strong id="bank-count">0</strong></article></section>
+    <p id="empty" class="empty">Nu există încă înscrieri temporare în acest browser.</p>
+    <div id="table-wrap" class="table-wrap" hidden><table><thead><tr><th>Referință</th><th>Participant</th><th>E-mail</th><th>Telefon</th><th>Cursă</th><th>Pachet</th><th>Tricou</th><th>Voucher</th><th>Total</th><th>Metodă</th><th>Stare</th><th>Creată la</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <aside><strong>Important:</strong> momentan acesta este stocajul temporar local al prototipului. Pagina vede doar înscrierile făcute în același browser și pe aceeași adresă (de exemplu, ambele pagini deschise prin serverul local). În producție, acest tabel va fi alimentat din baza de date și protejat prin autentificare.</aside>
+  </main>
+</body>
+</html>
